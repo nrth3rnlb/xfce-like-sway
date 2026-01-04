@@ -1,6 +1,16 @@
-## XFCE like Sway
+# XFCE like Sway
 
-### XFCE Sway-Style Keybindings
+## Voraussetzungen
+
+The scripts require an X11 server.
+
+The script requires the following tools for execution:
+
+* xdotool – for window and mouse management
+* wmctrl – for window management via the window manager
+* xrandr – for monitor information
+
+## XFCE Sway-Style Keybindings
 
 | Function          | Shortcut                    | Script                     |
 |-------------------|-----------------------------|----------------------------|
@@ -13,13 +23,13 @@
 | Center window     | Super + C                   | `tile.sh c`                |
 | Fullscreen toggle | Super + F                   | `tile.sh f`                |
 
-### Workspace setup
+## Workspace setup
 
 - Workspaces 1–4 → left monitor
 - Workspaces 5–8 → right monitor
 - Mouse decides with focus-monitor.sh on which monitor the workspace becomes active
 
-### Explanation
+## Explanation
 
 - HJKL tiling incl. ⅓ / ⅔ layouts
 - Resize cycles
